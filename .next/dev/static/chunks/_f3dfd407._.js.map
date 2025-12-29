@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///F:/PH%20Practices/issue-reporting/issue-reporting-frontend/app/page.jsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect } from 'react';\nimport { useRouter } from 'next/navigation';\nimport useAuth from '../hooks/useAuth';\n\nexport default function Home() {\n  const { isAuthenticated, loading } = useAuth();\n  const router = useRouter();\n\n  \n  useEffect(() => {\n    \n    if (isAuthenticated) {\n      router.push('/home');\n    } else {\n      router.push('/');\n    }\n  }, [isAuthenticated, router]);\n\n  \n\n  return null; \n}"],"names":[],"mappings":";;;;AAEA;AACA;AACA;;AAJA;;;;AAMe,SAAS;;IACtB,MAAM,EAAE,eAAe,EAAE,OAAO,EAAE,GAAG,IAAA,8HAAO;IAC5C,MAAM,SAAS,IAAA,kJAAS;IAGxB,IAAA,0KAAS;0BAAC;YAER,IAAI,iBAAiB;gBACnB,OAAO,IAAI,CAAC;YACd,OAAO;gBACL,OAAO,IAAI,CAAC;YACd;QACF;yBAAG;QAAC;QAAiB;KAAO;IAI5B,OAAO;AACT;GAjBwB;;QACe,8HAAO;QAC7B,kJAAS;;;KAFF"}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":["file:///F:/PH%20Practices/issue-reporting/issue-reporting-frontend/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0]}}]
+}

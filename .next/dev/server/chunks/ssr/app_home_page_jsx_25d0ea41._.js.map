@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///F:/PH%20Practices/issue-reporting/issue-reporting-frontend/app/home/page.jsx"],"sourcesContent":["'use client';\r\nimport React from 'react';\r\n\r\nconst Page = () => {\r\n    return (\r\n        \r\n        <div>\r\n            hello world\r\n        </div>\r\n    );\r\n}\r\n\r\nexport default Page;\r\n"],"names":[],"mappings":";;;;;AACA;AADA;;;AAGA,MAAM,OAAO;IACT,qBAEI,8OAAC;kBAAI;;;;;;AAIb;uCAEe"}}]
+}

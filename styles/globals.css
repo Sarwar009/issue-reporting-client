@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* Light gray background */
+    color: #111827; /* Dark gray text */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+a {
+    color: #3b82f6; /* Blue links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.btn {
+    @apply bg-blue-500 text-white font-bold py-2 px-4 rounded;
+}
+
+.btn:hover {
+    @apply bg-blue-600;
+}
+
+.card {
+    @apply bg-white shadow-md rounded-lg p-4 mb-4;
+}
+
+.badge {
+    @apply inline-block px-2 py-1 text-xs font-bold rounded-full;
+}
+
+.badge-open {
+    @apply bg-green-500 text-white;
+}
+
+.badge-in-progress {
+    @apply bg-yellow-500 text-white;
+}
+
+.badge-resolved {
+    @apply bg-gray-500 text-white;
+}

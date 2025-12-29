@@ -1,0 +1,25 @@
+{
+  "name": "issue-reporting-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Issue Reporting System built with Next.js and Tailwind CSS",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "^2.2.19"
+  },
+  "devDependencies": {
+    "postcss": "^8.3.6",
+    "autoprefixer": "^10.3.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

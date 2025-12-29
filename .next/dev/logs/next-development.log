@@ -1,0 +1,104 @@
+[00:00:02.705] Server  LOG     ✓ Ready in 1534ms
+[00:00:08.054] Browser ERROR   Auth error: {"config":{"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjY5NTQ2NTQsImV4cCI6MTc2NzA0MTA1NH0.ckudQpf43szNvc8SxWmXm8QB-KCTGuPAwS_ETSBD-Ws"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"http://localhost:5000/auth/me","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Network Error","name":"Error","stack":"Error: Network Error\n    at createError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2065:17)\n    at XMLHttpRequest.handleError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2379:20)"}
+[00:00:08.054] Browser ERROR   Auth error: {"config":{"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjY5NTQ2NTQsImV4cCI6MTc2NzA0MTA1NH0.ckudQpf43szNvc8SxWmXm8QB-KCTGuPAwS_ETSBD-Ws"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"http://localhost:5000/auth/me","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Network Error","name":"Error","stack":"Error: Network Error\n    at createError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2065:17)\n    at XMLHttpRequest.handleError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2379:20)"}
+[00:00:08.054] Browser ERROR   Error fetching issues: {"config":{"headers":{"Accept":"application/json, text/plain, */*"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"http://localhost:5000/issues","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Network Error","name":"Error","stack":"Error: Network Error\n    at createError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2065:17)\n    at XMLHttpRequest.handleError (http://localhost:3000/_next/static/chunks/_07d0e376._.js:2379:20)"}
+[00:00:08.054] Browser LOG     null user
+[00:00:08.054] Browser LOG     [2;38;2;124;124;124m%s[0m null user
+[00:00:31.090] Browser LOG     [{"_id":"695198dedb25bb1de61ec9cd","category":null,"createdAt":"2025-12-28T20:53:50.721Z","description":"I don't know where i lost my device.","location":null,"priority":null,"status":"pending","title":"Mobile Phone","userId":"6951962019064b51b0bd3140"},{"_id":"69519b1fb8ed0940d058c431","category":null,"createdAt":"2025-12-28T21:03:27.828Z","description":"dwada","location":null,"priority":null,"status":"pending","title":"dwada","userId":"6951962019064b51b0bd3140"}]
+[00:00:31.091] Browser LOG     null user
+[00:00:31.091] Browser LOG     [2;38;2;124;124;124m%s[0m null user
+[00:01:02.250] Browser LOG     [{"_id":"695198dedb25bb1de61ec9cd","category":null,"createdAt":"2025-12-28T20:53:50.721Z","description":"I don't know where i lost my device.","location":null,"priority":null,"status":"pending","title":"Mobile Phone","userId":"6951962019064b51b0bd3140"},{"_id":"69519b1fb8ed0940d058c431","category":null,"createdAt":"2025-12-28T21:03:27.828Z","description":"dwada","location":null,"priority":null,"status":"pending","title":"dwada","userId":"6951962019064b51b0bd3140"}]
+[00:01:02.250] Browser LOG     null user
+[00:01:02.250] Browser LOG     [2;38;2;124;124;124m%s[0m null user
+[00:01:02.250] Browser LOG     [{"_id":"695198dedb25bb1de61ec9cd","category":null,"createdAt":"2025-12-28T20:53:50.721Z","description":"I don't know where i lost my device.","location":null,"priority":null,"status":"pending","title":"Mobile Phone","userId":"6951962019064b51b0bd3140"},{"_id":"69519b1fb8ed0940d058c431","category":null,"createdAt":"2025-12-28T21:03:27.828Z","description":"dwada","location":null,"priority":null,"status":"pending","title":"dwada","userId":"6951962019064b51b0bd3140"}]
+[00:01:02.250] Browser LOG     null user
+[00:01:02.250] Browser LOG     [2;38;2;124;124;124m%s[0m null user
+[00:01:02.788] Browser LOG     {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:01:02.788] Browser LOG     [2;38;2;124;124;124m%s[0m {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:01:02.788] Browser LOG     {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:01:02.788] Browser LOG     [2;38;2;124;124;124m%s[0m {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:01:29.727] Server  LOG     ✓ Compiled in 20ms
+[00:01:37.868] Server  LOG     ✓ Compiled in 6ms
+[00:01:39.141] Server  LOG     ✓ Compiled in 9ms
+[00:01:40.302] Server  LOG     ✓ Compiled in 8ms
+[00:01:44.134] Server  LOG     ✓ Compiled in 49ms
+[00:01:46.876] Server  LOG     ✓ Compiled in 13ms
+[00:01:49.211] Server  LOG     ✓ Compiled in 12ms
+[00:01:51.132] Server  LOG     ✓ Compiled in 13ms
+[00:02:09.749] Server  LOG     ✓ Compiled in 10ms
+[00:02:14.042] Server  LOG     ✓ Compiled in 10ms
+[00:02:16.207] Server  LOG     ✓ Compiled in 10ms
+[00:02:28.360] Server  LOG     ✓ Compiled in 10ms
+[00:02:32.096] Server  LOG     ✓ Compiled in 9ms
+[00:02:35.396] Server  LOG     ✓ Compiled in 8ms
+[00:02:44.161] Server  LOG     ✓ Compiled in 12ms
+[00:02:46.899] Server  LOG     ✓ Compiled in 10ms
+[00:02:50.495] Server  LOG     ✓ Compiled in 9ms
+[00:02:57.256] Server  LOG     ✓ Compiled in 9ms
+[00:03:05.494] Server  LOG     ✓ Compiled in 32ms
+[00:03:10.155] Server  LOG     ✓ Compiled in 20ms
+[00:03:11.173] Server  LOG     ✓ Compiled in 9ms
+[00:03:12.853] Server  LOG     ✓ Compiled in 10ms
+[00:03:42.533] Server  LOG     ✓ Compiled in 9ms
+[00:03:50.208] Server  LOG     ✓ Compiled in 31ms
+[00:03:51.803] Server  LOG     ✓ Compiled in 17ms
+[00:03:57.009] Server  LOG     ✓ Compiled in 10ms
+[00:03:59.719] Server  LOG     ✓ Compiled in 11ms
+[00:04:10.068] Server  LOG     ✓ Compiled in 18ms
+[00:04:26.269] Server  LOG     ✓ Compiled in 15ms
+[00:04:26.404] Browser ERROR   ./components/IssueCard.js:12:26
+Parsing ecmascript source code failed
+  10 |                 (Array.isArray(issue) ? issue : [issue]).map((iss) => (
+  11 |             <div key={iss._id} className="border rounded-lg p-4 shadow-md mb-4 relative w-full h-48">
+> 12 |             <p className='className="absolute top-20 left-20"><StatusBadge status={iss.status} /></p>
+     |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 13 |                 <h3 className="text-lg font-semibold">{iss.title}</h3>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 14 |                 <p className="text-gray-700">{iss.description}</p>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 15 |                 <p>{user?.name}</p>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 16 |                 <p>{user?.email}</p>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 17 |                 
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 18 |             </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 19 |         ))
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 20 |             }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 21 |         </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 22 |     );
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 23 | };
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 24 |
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 25 | export default IssueCard;
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./components/IssueCard.js [Client Component Browser]
+    ./app/page.jsx [Client Component Browser]
+    ./app/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./components/IssueCard.js [Client Component SSR]
+    ./app/page.jsx [Client Component SSR]
+    ./app/page.jsx [Server Component]
+[00:04:33.132] Browser LOG     {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:04:33.132] Browser LOG     [2;38;2;124;124;124m%s[0m {"_id":"6951962019064b51b0bd3140","createdAt":"2025-12-28T20:42:08.267Z","email":"test2@gmail.com","isAdmin":false,"name":"test2","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTE5NjIwMTkwNjRiNTFiMGJkMzE0MCIsImlzQWRtaW4iOmZhbHNlLCJpYXQiOjE3NjcwMDIxMTcsImV4cCI6MTc2NzA4ODUxN30.GU7YolKWBNJlNxhc5cN16l92k6lVycFXSx5ZZoBdFv8"} user
+[00:04:37.549] Server  LOG     ✓ Compiled in 11ms
+[00:04:40.789] Server  LOG     ✓ Compiled in 9ms
+[00:04:47.342] Server  LOG     ✓ Compiled in 13ms
+[00:04:49.890] Server  LOG     ✓ Compiled in 9ms
+[00:04:53.856] Server  LOG     ✓ Compiled in 12ms
+[00:05:12.775] Server  LOG     ✓ Compiled in 10ms
+[00:05:15.161] Server  LOG     ✓ Compiled in 67ms
+[00:05:19.303] Server  LOG     ✓ Compiled in 9ms
+[00:05:21.877] Server  LOG     ✓ Compiled in 8ms
