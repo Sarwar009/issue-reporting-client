@@ -1,18 +1,21 @@
+'use client';
 import { useEffect, useState } from 'react';
 import axios from 'axios';
-import StatusBadge from '@/components/StatusBadge';
-import ProtectedRoute from '@/components/ProtectedRoute';
-import DashboardLayout from '@/components/DashboardLayout';
+import ProtectedRoute from '../../../components/ProtectedRoute';
+import DashboardLayout from '../../../components/DashboardLayout';
+import StatusBadge from '../../../components/StatusBadge';
 
 const AdminIssuesPage = () => {
   const [issues, setIssues] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
+  const url = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+
   useEffect(() => {
     const fetchIssues = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/issues', {
+        const response = await axios.get(`${url}/issues`, {
           headers: {
             Authorization: `Bearer ${localStorage.getItem('token')}`,
           },

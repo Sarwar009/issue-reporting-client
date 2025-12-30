@@ -11,12 +11,14 @@ const RegisterPage = () => {
   const [error, setError] = useState('');
   const router = useRouter();
 
+  const url = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+
   const handleRegister = async (e) => {
     e.preventDefault();
     setError('');
 
     try {
-      const response = await axios.post('http://localhost:5000/auth/register', {
+      const response = await axios.post(`${url}/auth/register`, {
         name,
         email,
         password,

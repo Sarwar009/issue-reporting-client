@@ -2,6 +2,8 @@
 import { useState } from 'react';
 import axios from 'axios';
 import { useRouter } from 'next/navigation';
+import useAuth from '../../hooks/useAuth';
+import LoadingSpinner from '../../components/LoadingSpinner';
 
 const CreateIssuePage = () => {
   const [title, setTitle] = useState('');
@@ -9,6 +11,9 @@ const CreateIssuePage = () => {
   const [status, setStatus] = useState('open');
   const [error, setError] = useState('');
   const router = useRouter();
+  const {loading} = useAuth();
+
+  const url = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -18,7 +23,7 @@ const CreateIssuePage = () => {
       const token = localStorage.getItem('token');
       
       await axios.post(
-        'http://localhost:5000/issues',
+        `${url}/issues`,
         { title, description, status },
         {
           headers: {
@@ -31,6 +36,8 @@ const CreateIssuePage = () => {
       setError('Failed to create issue. Please try again.');
     }
   };
+
+  if(loading) return <LoadingSpinner />
 
   return (
     <div className="max-w-md mx-auto mt-10">

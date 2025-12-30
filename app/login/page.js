@@ -10,12 +10,14 @@ const LoginPage = () => {
   const [error, setError] = useState('');
   const router = useRouter();
 
+  const url = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
     try {
-      const response = await axios.post('http://localhost:5000/auth/login', {
+      const response = await axios.post(`${url}/auth/login`, {
         email,
         password,
       });

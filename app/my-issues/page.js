@@ -32,23 +32,14 @@ const MyIssuesPage = () => {
     fetchIssues();
   }, []);
 
-  if (loading) {
-    return <div>Loading...</div>;
-  }
+  const noContent = () => {if(issues.length === 0) return <p>No issues found.</p>}
 
   return (
     <ProtectedRoute>
       <div className="p-4">
         <h1 className="text-2xl font-bold mb-4">My Issues</h1>
-        {issues.length === 0 ? (
-          <p>No issues found.</p>
-        ) : (
-          <div className="grid grid-cols-1 gap-4">
-            {issues.map(issue => (
-              <IssueCard key={issue._id} issue={issue} />
-            ))}
-          </div>
-        )}
+        {noContent()}
+        <IssueCard key={issues._id} issue={issues} />
       </div>
     </ProtectedRoute>
   );

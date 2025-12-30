@@ -3,7 +3,11 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import useAuth from "../hooks/useAuth";
-import IssueCard from "../components/IssueCard";
+import Hero from "../components/Hero";
+import Category from "../components/Category";
+import LatestIssues from "../components/LatestIssues";
+import RecentSolved from "../components/RecentSolved";
+import LoadingSpinner from "../components/LoadingSpinner";
 
 export default function Home() {
   const { url, user } = useAuth();
@@ -28,13 +32,15 @@ export default function Home() {
   }, []);
 
   
-  if (loading) return <div>Loading...</div>;
+  if (loading) return <LoadingSpinner />;
   console.log(user, 'user');
 
   return (
-    <div className="p-6">
-      <h1 className="text-2xl font-bold">Welcome</h1>
-      <IssueCard issue={issues} />
+    <div>
+      <Hero />
+      <Category />
+      <LatestIssues issues={issues} />
+      <RecentSolved issues={issues} />
     </div>
   );
 }

@@ -23,9 +23,8 @@ a:hover {
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1rem;
+    padding-right: 40px;
+    padding-left: 40px;
 }
 
 .btn {
@@ -54,4 +53,46 @@ a:hover {
 
 .badge-resolved {
     @apply bg-gray-500 text-white;
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes corePulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: blur(0px);
+  }
+  50% {
+    transform: scale(1.15);
+    filter: blur(2px);
+  }
+}
+
+@keyframes fade {
+  0%,100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 12s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spinReverse 8s linear infinite;
+}
+
+.animate-core {
+  animation: corePulse 2s ease-in-out infinite;
+}
+
+.animate-fade {
+  animation: fade 1.8s ease-in-out infinite;
 }

@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/issues/page": "app/admin/issues/page.js",
+  "/create-issue/page": "app/create-issue/page.js",
+  "/login/page": "app/login/page.js",
+  "/my-issues/page": "app/my-issues/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js"
+}
